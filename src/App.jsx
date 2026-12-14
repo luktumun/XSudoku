@@ -79,8 +79,7 @@ export default function App() {
       <section className="validator" aria-labelledby="page-title">
         <h1 id="page-title">Sudoku Validator</h1>
         <p className="instructions">
-          Enter numbers from 1 to 9. Empty cells are allowed; validate to check
-          for duplicates in each row, column, and 3×3 box.
+          Enter numbers 1-9 and validate the board.
         </p>
 
         <div className="board" role="grid" aria-label="Sudoku board">
